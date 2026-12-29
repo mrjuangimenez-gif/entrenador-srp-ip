@@ -495,6 +495,8 @@ table.matrix tr:last-child td{border-bottom:0}
 .rng-list-row.on{border-color:rgba(244,201,107,.55);background:var(--gold-bg);color:var(--text)}
 .rfi-hand-label{letter-spacing:-1px}
 .texture-line{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+/* optimización móvil: sin delay de tap ni highlight gris en botones */
+button,.btn,.tab,.option,.seg-btn,.rng-cell{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 @media (max-width:620px){
   .rng-cell{font-size:clamp(8px,2.3vw,9.5px);aspect-ratio:1.16/1}
   .range-panel,.range-side{padding:14px 9px}
